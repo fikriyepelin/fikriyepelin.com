@@ -38,11 +38,11 @@
     .descriptor { max-width:830px; margin:20px 0 0; color:#5A6268; font-size:14px; line-height:1.65; }
     .credential { margin:8px 0 0; color:#595a52; font-size:14px; line-height:1.65; }
     .news { position:relative; width:min(650px,100%); height:clamp(175px,18vw,220px); margin:30px 0 0; overflow:hidden; }
-    .news-card { position:absolute; inset:0; display:grid; grid-template-columns:clamp(105px,15vw,150px) 1fr; opacity:0; animation:news-cycle 21s infinite; }
+    .news-card { position:absolute; inset:0; display:grid; grid-template-columns:clamp(105px,15vw,150px) 1fr; opacity:0; animation:news-cycle 28s infinite; }
     .news-card:nth-child(1) { animation-delay:0s; }
-    .news-card:nth-child(2) { animation-delay:5.25s; }
-    .news-card:nth-child(3) { animation-delay:10.5s; }
-    .news-card:nth-child(4) { animation-delay:15.75s; }
+    .news-card:nth-child(2) { animation-delay:7s; }
+    .news-card:nth-child(3) { animation-delay:14s; }
+    .news-card:nth-child(4) { animation-delay:21s; }
     @keyframes news-cycle { 0%, 24% { opacity:1; } 29%,100% { opacity:0; } }
     .news-date { display:flex; flex-direction:column; justify-content:space-between; padding:19px 17px; color:#f4f0e7; }
     .news-label { margin:0; font-size:9px; font-weight:500; letter-spacing:.16em; text-transform:uppercase; }
