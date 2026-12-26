@@ -35,9 +35,10 @@
     h1 em { color:var(--earth); }
     .intro { max-width:660px; margin:35px 0 0; color:#595a52; font-size:14px; line-height:1.65; }
     .selected-work { max-width:880px; height:clamp(360px,40vw,520px); margin:0 0 68px; overflow:hidden; position:relative; background:#d6c7b2; }
-    .work-card { position:absolute; inset:0; display:grid; grid-template-columns:35% 65%; opacity:0; animation:show-card 21s infinite; }
+    .work-card { position:absolute; inset:0; display:grid; grid-template-columns:35% 65%; opacity:0; animation:show-card 28s infinite; }
     .work-card:nth-child(2) { animation-delay:7s; }
     .work-card:nth-child(3) { animation-delay:14s; }
+    .work-card:nth-child(4) { animation-delay:21s; }
     .work-copy { position:relative; z-index:1; display:flex; flex-direction:column; justify-content:space-between; padding:clamp(25px,4.2vw,54px); }
     .work-label { margin:0; font-size:9px; font-weight:500; letter-spacing:.17em; text-transform:uppercase; }
     .work-title { max-width:430px; margin:0; font-family:"Bodoni Moda",Georgia,serif; font-size:clamp(21px,2.6vw,34px); font-weight:500; line-height:1.04; letter-spacing:-.04em; }
@@ -48,10 +49,12 @@
     .cover-nile { background-image:url("cover-niles-earth.png?v=2"); }
     .cover-vernacular { background-image:url("cover-earthen-wood-vernacular.png"); }
     .cover-flax { background-image:url("cover-flax.png"); }
+    .cover-perge { background-image:url("cover-perge.png"); }
+    .work-card.perge { background:#d8cbc0; }
     .work-card.nile { background:#4ba4a3; }
     .work-card.vernacular { background:#b79b7d; }
     .work-card.flax { background:#d8d7d1; }
-    @keyframes show-card { 0%, 28% { opacity:1; } 33%, 100% { opacity:0; } }
+    @keyframes show-card { 0%, 21% { opacity:1; } 25%, 100% { opacity:0; } }
     .section { max-width:1080px; margin-top:58px; }
     .section-title { margin:0 0 9px; color:var(--earth); font-size:9px; font-weight:500; letter-spacing:.15em; text-transform:uppercase; }
     .entry { display:grid; grid-template-columns:46px minmax(0,1fr); gap:16px; padding:14px 0; }
@@ -114,6 +117,10 @@
       <article class="work-card vernacular">
         <div class="work-copy"><p class="work-label">Selected Work</p><h2 class="work-title">Documenting Ancient Earthen Building Material Ingredients</h2><p class="work-meta">Earthen &amp; Wood Vernacular Heritage and Climate Change · Lund · 2021</p></div>
         <div class="work-cover"><div class="work-frame cover-vernacular" role="img" aria-label="Earthen and Wood Vernacular Heritage and Climate Change proceedings cover"></div></div>
+      </article>
+      <article class="work-card perge">
+        <div class="work-copy"><p class="work-label">Selected Work</p><h2 class="work-title">The Northern Bath of Perge: Reassessment Based on Recent Survey Data</h2><p class="work-meta">Anatolian Research · 2026</p></div>
+        <div class="work-cover"><div class="work-frame cover-perge" role="img" aria-label="First page of The Northern Bath of Perge article"></div></div>
       </article>
     </section>
 
